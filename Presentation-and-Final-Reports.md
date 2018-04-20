@@ -3,7 +3,7 @@
 // TODO
 
 ## Final Reports
-*   Bc. Ľudovít Labaj
+*   Ľudovít Labaj
 *   Ľuboš Lahučký
 *   Matej Lukeš
 *   Kristýna Pekárková
