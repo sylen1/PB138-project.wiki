@@ -11,9 +11,8 @@
 5. Remove selected media from the media collection
 
 ### Used Technologies
--   [Java EE platform](http://www.oracle.com/technetwork/java/javaee/overview/index.html)
--   [Jetty Servlet Engine](http://www.eclipse.org/jetty/)
--   [Spring Framework](http://spring.io/)
+- [eXist database](http://exist-db.org)
+- [Spring Framework](http://spring.io/)
 
 ### Use Case Diagram
 
