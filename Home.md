@@ -17,7 +17,7 @@ The application requirements were:
 **Detailed description** (CZ): [XMLVideoJavaWeb: Webová aplikace pro správu videotéky v nativní XML databázi](https://is.muni.cz/auth/rozpis/tema?lang=en;balik=321805;tema=326587;predmet=990603;kod=PB138;obdobi=7024;fakulta=1433;uplne_info=1)
 
 #### Developers
-Ľudovít Labaj, 461462  
-Ľuboš Lahučký, 456377  
-Matej Lukeš, 456316  
-Kristýna Pekárková, 456384
+[Ľudovít Labaj](https://github.com/sylen1), 461462  
+[Ľuboš Lahučký](https://github.com/LubosLahucky), 456377  
+[Matej Lukeš](https://github.com/brumteles147), 456316  
+[Kristýna Pekárková](https://github.com/kpekarkova), 456384
