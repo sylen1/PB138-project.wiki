@@ -20,4 +20,4 @@ The application requirements were:
 [Ľudovít Labaj](https://github.com/sylen1), 461462 - Frontend, project setup  
 [Ľuboš Lahučký](https://github.com/LubosLahucky), 456377 - XML database setup, API  
 [Matej Lukeš](https://github.com/brumteles147), 456316 - XSLT transformation  
-[Kristýna Pekárková](https://github.com/kpekarkova), 456384 - Project management, documentation  
+[Kristýna Pekárková](https://github.com/kpekarkova), 456384 - Project management, documentation, API unit tests
