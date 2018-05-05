@@ -1,6 +1,6 @@
 ## XMLVideoJavaWeb
 #### About
-This application is a team project for the PB138 'Modern Markup Languages and Their Application' (Spring 2018) course at Faculty of Informatics, Masaryk University, Brno. 
+This application is a team project for the PB138 'Modern Markup Languages and Their Applications' (Spring 2018) course at Faculty of Informatics, Masaryk University, Brno. 
 
 #### Project Task
 Our task was to design and develop a JavaEE based application for managing and administrating a media collection saved in a native XML database.  
