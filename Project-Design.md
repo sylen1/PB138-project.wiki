@@ -13,6 +13,7 @@
 ### Used Technologies
 - [eXist database](http://exist-db.org)
 - [Spring Framework](http://spring.io/)
+- [XML:DB API] (http://xmldb-org.sourceforge.net/xapi/)
 
 ### Use Case Diagram
 
