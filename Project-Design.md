@@ -26,7 +26,9 @@ We don't have any entities in our project. We have decided to use a different ap
 * Via XQuery we retrieve a desired XML String (e.g. searched category/media, all categories) from the database.
 * Then we transform the string via XSLT into a HTML fragment.
 
-                                      XML Database -- XQuery -> XML String -- XSLT -> HTML
+~~~
+XML Database -- XQuery -> XML String -- XSLT -> HTML
+~~~
 
 ### Dependencies
 
