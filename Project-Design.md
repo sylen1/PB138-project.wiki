@@ -27,9 +27,7 @@ We don't have any entities in our project. We have decided to use a different ap
 * then we transform the string via XSLT into a HTML fragment,
 * and finally insert HTML fragment into HTML template.
 
-~~~
-XML Database -- XQuery -> XML String -- XSLT -> HTML
-~~~
+![sequence diagram](https://github.com/sylen1/PB138-project/raw/master/docs/sequence%20diagram.png)
 
 ### Dependencies
 
