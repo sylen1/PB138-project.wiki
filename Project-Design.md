@@ -17,7 +17,7 @@
 
 ### Use Case Diagram
 
-// TODO
+![](https://github.com/sylen1/PB138-project/blob/master/docs/use%20case%20diagram.png)
 
 ### Class Diagram
 
