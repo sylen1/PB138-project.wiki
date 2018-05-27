@@ -1,4 +1,3 @@
-# Build and Deployment
 ## Requirements
 Project requires Java 8 or later with properly configured `JAVA_HOME` enviroment variable.
 ## Build
