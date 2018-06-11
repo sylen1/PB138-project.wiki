@@ -30,7 +30,3 @@ We don't have any entities in our project. We have decided to use a different ap
 ![sequence diagram](https://github.com/sylen1/PB138-project/raw/master/docs/sequence%20diagram.png)
 
 for example dataset, please see [sample-database.xml](https://github.com/sylen1/PB138-project/blob/master/sample-database.xml)
-
-### Dependencies
-
-// TODO
